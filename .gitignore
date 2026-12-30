@@ -1,0 +1,17 @@
+node_modules/
+vendor/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.backup
+*.dump
+dist/
+build/
+.idea/
+.vscode/
